@@ -1,0 +1,51 @@
+html {background-color: #F0F0F0;
+		font-family: sans-serif;
+		font-size: 20px;
+		color: #134242;
+		margin-inline: 50px;}
+
+.einleitung {text-align: center;
+				padding-bottom: 70px;}
+
+.einleitung p {font-size: 35px;
+				padding-inline: 150px;}
+
+h1 {font-size: 120px;
+	color: #29B3B3;
+	}
+
+h2 {font-size: 30px;
+	color: #29B3B3;
+	padding-top: 40px;}	
+
+.wie.bilder {display: no-flex;
+		flex-direction: column;
+		gap:5px;}
+
+.wie p {width: 200px;}
+
+.wie {display: inline-flex;
+	   vertical-align: top;
+		margin-right: 50px;}
+
+.waswo p {width: 200px;}
+
+.waswo {display: inline-flex;
+		vertical-align: top;
+		margin-right: 50px;}
+
+.waswo.pic {display: no-flex;
+			flex-direction: row;
+				gap: 180px;}
+
+.Mainpoint h1 {font-size: 60px;
+				padding-top: 40px;}
+
+.ende {text-align: center;
+		padding-top: 50px;
+		padding-bottom: 300px;}
+
+.ende p {padding-inline: 200px;
+			padding-bottom: 30px;}
+
+
